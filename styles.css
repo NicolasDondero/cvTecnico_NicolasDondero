@@ -130,6 +130,7 @@ header h1 span {
 
 .header-cta {
     display: flex;
+    flex-wrap: wrap;
     gap: 14px;
     margin-top: 28px;
 }
@@ -307,6 +308,43 @@ section {
     color: var(--text-dim);
     font-size: 0.9rem;
     margin-top: 4px;
+}
+
+.header-cta .btn-primary {
+    margin-top: 0;
+}
+
+.exp-desc {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    margin-top: 6px;
+}
+
+.exp-tags {
+    margin: 12px 0 10px;
+}
+
+.exp-list {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    padding-left: 18px;
+}
+
+.exp-list li {
+    margin-bottom: 4px;
+}
+
+.exp-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--accent-blue);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.exp-link:hover {
+    text-decoration: underline;
 }
 
 /* Contacto */

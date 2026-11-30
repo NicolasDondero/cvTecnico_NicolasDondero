@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Diego Nicolas Dondero Scarponi — Desarrollador Full Stack. Node.js, Express, React, TypeScript, Vite y Electron.">
+    <meta name="description" content="Diego Nicolas Dondero Scarponi — Desarrollador Full Stack y Técnico Universitario en Programación (UNAHUR). JavaScript, TypeScript, React, Node.js, Express, Electron.">
     <title>Diego Nicolas Dondero Scarponi | Desarrollador Full Stack</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,8 +17,9 @@
             <a href="#perfil" class="nav-logo">DD<span>.</span></a>
             <div class="nav-links">
                 <a href="#tecnologias">Stack</a>
-                <a href="#proyectos">Proyectos</a>
+                <a href="#formacion">Formación</a>
                 <a href="#experiencia">Experiencia</a>
+                <a href="#proyectos">Proyectos</a>
                 <a href="#contacto">Contacto</a>
             </div>
         </div>
@@ -28,10 +29,11 @@
         <div class="header-content">
             <span class="badge">Disponible para nuevas oportunidades</span>
             <h1>Diego Nicolas <span>Dondero Scarponi</span></h1>
-            <p class="header-role">Desarrollador Full Stack</p>
+            <p class="header-role">Desarrollador Full Stack · Técnico Universitario en Programación</p>
             <p class="header-sub">Node.js &amp; Express en el backend · React, TypeScript y Vite en el frontend</p>
             <div class="header-cta">
                 <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+                <a href="CV_Diego_Dondero_Scarponi.pdf" class="btn-secondary" download>Descargar CV (PDF)</a>
                 <a href="#contacto" class="btn-secondary">Contactar</a>
             </div>
         </div>
@@ -41,11 +43,11 @@
         <section id="perfil" class="card">
             <h2>Perfil Profesional</h2>
             <p>
-                Desarrollador Full Stack enfocado en construir aplicaciones web completas: APIs REST con
-                Node.js y Express del lado del servidor, e interfaces modernas con React, TypeScript y Vite del
-                lado del cliente. Trabajo con bases de datos relacionales y no relacionales (SQL, MongoDB) y
-                herramientas de contenedores como Docker. Aprendo rápido, escribo código limpio y busco aportar
-                soluciones eficientes en equipos de desarrollo colaborativos.
+                Técnico Universitario en Programación (UNAHUR, 2026) y Desarrollador Full Stack con foco en
+                JavaScript y TypeScript. Como freelance, desarrollo y mantengo para una clienta una aplicación de
+                escritorio con Electron, React y TypeScript, con 453 tests automatizados (Vitest) y CI/CD con
+                GitHub Actions. Tengo experiencia con APIs REST en Node.js y Express, React con Vite, bases de
+                datos SQL y MongoDB, Docker y Git. Proactivo y con aprendizaje autónomo constante.
             </p>
         </section>
 
@@ -62,6 +64,7 @@
                     <span class="tech-tag">Tailwind CSS</span>
                     <span class="tech-tag">JavaScript</span>
                     <span class="tech-tag">React Router</span>
+                    <span class="tech-tag">Zustand</span>
                     <span class="tech-tag">HTML5</span>
                     <span class="tech-tag">CSS3</span>
                     <span class="tech-tag">Bootstrap</span>
@@ -74,6 +77,7 @@
                     <span class="tech-tag">Node.js</span>
                     <span class="tech-tag">Express</span>
                     <span class="tech-tag">REST APIs</span>
+                    <span class="tech-tag">Zod</span>
                     <span class="tech-tag">SQL</span>
                     <span class="tech-tag">MongoDB</span>
                     <span class="tech-tag">Redis</span>
@@ -92,60 +96,98 @@
             </div>
         </section>
 
+        
+
+        <section id="formacion" class="card">
+            <h2>Formación</h2>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Técnico Universitario en Programación</h3>
+                    <span class="exp-date">Finalizada en 2026</span>
+                </div>
+                <p class="exp-place">Universidad Nacional de Hurlingham (UNAHUR)</p>
+            </div>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Educación Secundaria Completa</h3>
+                    <span class="exp-date">2013 – 2019</span>
+                </div>
+                <p class="exp-place">Escuela Estatal Secundaria N.º 33</p>
+            </div>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Idiomas</h3>
+                </div>
+                <p class="exp-place">Español nativo · Inglés intermedio (B1)</p>
+            </div>
+        </section>
+
+        <section id="experiencia" class="card">
+            <h2>Experiencia</h2>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Desarrollador Full Stack Freelance — Gestor Cerezo</h3>
+                    <span class="exp-date">Ago 2026 – Actualidad</span>
+                </div>
+                <p class="exp-place">Emprendimiento de pastelería, velas y boxes</p>
+                <div class="proyecto-tags exp-tags">
+                    <span class="mini-tag">Electron</span>
+                    <span class="mini-tag">React 19</span>
+                    <span class="mini-tag">TypeScript</span>
+                    <span class="mini-tag">Tailwind</span>
+                    <span class="mini-tag">Zustand</span>
+                    <span class="mini-tag">Zod</span>
+                    <span class="mini-tag">Vitest</span>
+                </div>
+                <ul class="exp-list">
+                    <li>Relevé requisitos con la clienta y desarrollé una app de escritorio para gestionar productos, recetas, costos, materia prima, stock, pedidos, ventas, clientes y caja.</li>
+                    <li>Funcionamiento 100 % sin conexión, con persistencia local atómica, backups y migraciones de datos.</li>
+                    <li>453 tests automatizados con Vitest; TypeScript estricto y validación de datos con Zod.</li>
+                    <li>GitHub Actions (tests, typecheck y build) que publica el instalador con actualizaciones automáticas.</li>
+                    <li>Migración de datos desde la planilla Excel de la clienta y manual de uso como entregable final.</li>
+                </ul>
+                <a href="https://github.com/NicolasDondero/gestor_cerezo_releases" target="_blank" class="exp-link">Ver releases en GitHub →</a>
+            </div>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Empleado de Seguridad</h3>
+                    <span class="exp-date">Oct 2022 – Feb 2023</span>
+                </div>
+                <p class="exp-place">Sodimac — Villa Luzuriaga, Buenos Aires</p>
+                <p class="exp-desc">Control de accesos y prevención de pérdidas; trabajo bajo presión y cumplimiento de protocolos de seguridad.</p>
+            </div>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <h3>Operario General</h3>
+                    <span class="exp-date">May 2022 – Oct 2022</span>
+                </div>
+                <p class="exp-place">Coppel — Buenos Aires</p>
+                <p class="exp-desc">Tareas operativas y de reposición en entorno de retail, con foco en organización y trabajo en equipo.</p>
+            </div>
+        </section>
+
+        
+
         <section id="proyectos">
-            <h2>Proyectos destacados</h2>
+            <h2>Proyectos personales</h2>
 
             <div class="proyecto-card">
                 <div class="proyecto-info">
                     <div class="proyecto-tags">
                         <span class="mini-tag">Electron</span>
                         <span class="mini-tag">React</span>
-                        <span class="mini-tag">TypeScript</span>
-                        <span class="mini-tag">Tailwind</span>
-                        <span class="mini-tag">Vitest</span>
-                    </div>
-                    <h3>Gestor Cerezo</h3>
-                    <p>Aplicación de escritorio para una clienta real: gestiona su emprendimiento de pastelería, velas
-                        y boxes (productos, recetas, costos, materia prima, stock, pedidos, ventas, clientes y caja).
-                        Hecha con Electron, React 19 y TypeScript estricto, con Tailwind, Zustand y Zod. Funciona 100 %
-                        sin conexión, con persistencia local atómica y backups; 453 tests con Vitest e instalador para
-                        Windows con actualizaciones automáticas publicadas por GitHub Actions.</p>
-                    <a href="https://github.com/NicolasDondero/gestor_cerezo_releases/releases/latest" target="_blank" class="btn-primary">Ver release en GitHub</a>
-                </div>
-            </div>
-
-            <div class="proyecto-card">
-                <div class="proyecto-info">
-                    <div class="proyecto-tags">
-                        <span class="mini-tag">React</span>
-                        <span class="mini-tag">TypeScript</span>
+                        <span class="mini-tag">Node.js</span>
+                        <span class="mini-tag">Express</span>
                         <span class="mini-tag">Vite</span>
-                        <span class="mini-tag">Docker</span>
                     </div>
-                    <h3>Anti-Social Net</h3>
-                    <p>Red social full stack (proyecto grupal, UNAHUR) con feed de publicaciones, comentarios,
-                        etiquetas, perfiles de usuario y tema claro/oscuro. Frontend en React 19 + TypeScript + Vite
-                        con Context API para autenticación y rutas protegidas; consume una API REST propia
-                        (Node.js, MongoDB y Redis sobre Docker).</p>
-                    <a href="https://github.com/CristRamirez/ciu-anti-social" target="_blank" class="btn-primary">Ver en GitHub</a>
+                    <h3>Outward Build Planner</h3>
+                    <p>Aplicación de escritorio para armar personajes del videojuego Outward y calcular daño, defensa,
+                        resistencias e impacto con las fórmulas reales del juego. Interfaz con Electron y React, backend
+                        en Express con un catálogo de 1287 ítems y 164 skills sincronizado desde la API Cargo de
+                        MediaWiki, y un ejecutable portable para Windows distribuido por GitHub Releases.</p>
+                    <a href="https://github.com/NicolasDondero/Outward-Build-Planner" target="_blank" class="btn-primary">Ver en GitHub</a>
                 </div>
             </div>
-
-            <div class="proyecto-card">
-                <div class="proyecto-info">
-                    <div class="proyecto-tags">
-                        <span class="mini-tag">React</span>
-                        <span class="mini-tag">Vite</span>
-                        <span class="mini-tag">Bootstrap</span>
-                    </div>
-                    <h3>La Mitad Más Uno · Tienda Online</h3>
-                    <p>SPA de e-commerce (proyecto grupal, UNAHUR) con catálogo filtrable, carrito persistido en
-                        localStorage, rutas dinámicas por producto y formulario de compra con validaciones.
-                        Construida con React, React Router y React Bootstrap sobre Vite.</p>
-                    <a href="https://github.com/CristRamirez/tienda-parcial-ciu" target="_blank" class="btn-primary">Ver en GitHub</a>
-                </div>
-            </div>
-
             <div class="proyecto-card">
                 <div class="proyecto-info">
                     <div class="proyecto-tags">
@@ -157,42 +199,6 @@
                         y estética moderna.</p>
                     <a href="https://github.com/NicolasDondero/cvTecnico_NicolasDondero" target="_blank" class="btn-primary">Ver en GitHub</a>
                 </div>
-            </div>
-        </section>
-
-        <section id="experiencia" class="card">
-            <h2>Experiencia</h2>
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>Operario General</h3>
-                    <span class="exp-date">May 2022 – Oct 2022</span>
-                </div>
-                <p class="exp-place">Coppel — Buenos Aires</p>
-            </div>
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>Empleado de Seguridad</h3>
-                    <span class="exp-date">Oct 2022 – Feb 2023</span>
-                </div>
-                <p class="exp-place">Sodimac — Villa Luzuriaga, Buenos Aires</p>
-            </div>
-        </section>
-
-        <section id="formacion" class="card">
-            <h2>Formación</h2>
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>Tecnicatura Universitaria en Programación</h3>
-                    <span class="exp-date">En curso</span>
-                </div>
-                <p class="exp-place">Universidad Nacional de Hurlingham (UNAHUR)</p>
-            </div>
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>Educación Secundaria Completa</h3>
-                    <span class="exp-date">2013 – 2019</span>
-                </div>
-                <p class="exp-place">Escuela Estatal Secundaria N°33</p>
             </div>
         </section>
 

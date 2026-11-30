@@ -15,6 +15,7 @@ proyectos.
 - Sección de proyectos con
 enlaces
 - Información de contacto
+- CV en PDF optimizado para ATS (`CV_Diego_Dondero_Scarponi.pdf`) y su versión editable (`.docx`)
 ## Ver online
 https://nicolasdondero.github.io/cvTecnico_NicolasDondero
 ## Autor
